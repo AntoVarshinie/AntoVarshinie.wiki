@@ -6,7 +6,9 @@
 
 3.[To remove or edit a site](#To-Remove-Or-Edit-A-Site)
 
-4.[Open a new tab or window](#Open-a-new-tab-or-window)
+4.[Use tabs in Chrome](#Use-tabs-in-Chrome)
+
+5.[Open a new tab or window](#Open-a-new-tab-or-window)
 
 ##  What Is Google Chrome
    Google Chrome browser is a free web browser used for accessing the internet and running web-based applications. Google Chrome is available for Microsoft Windows, Apple macOS and Linux desktop operating systems (OSes), as well as the Android and iOS mobile operating systems. Google Chrome is the default browser for Google devices including Android phones and Chromebook laptops.
@@ -15,29 +17,29 @@
 
 ####  Customize your New Tab page 
 
-Open Chrome Chrome.
+* Open Chrome Chrome.
 
-At the bottom right of a New Tab page, click Customize Chrome .
+* At the bottom right of a New Tab page, click Customize Chrome .
 
-Under “Shortcuts,” select My shortcuts or Most visited sites.
+* Under “Shortcuts,” select My shortcuts or Most visited sites.
 
-To hide shortcuts, turn off Show shortcuts
+* To hide shortcuts, turn off Show shortcuts
 
 #### To Remove or Edit a Site
 
-Point to its icon. 
+* Point to its icon. 
 
-At the top right of the icon, click More More.
+* At the top right of the icon, click More More.
 
-Select either Edit shortcut or Remove.
+* Select either Edit shortcut or Remove.
 
 ##### Use tabs in Chrome:
 
-You can open as many tabs as you want in Chrome. You can also view all your tabs and switch between them. When you open a new tab, a personalized New Tab page based on your browsing history appears.
+* You can open as many tabs as you want in Chrome. You can also view all your tabs and switch between them. When you open a new tab, a personalized New Tab page based on your browsing history appears.
 
-Some of the ways you can customize your New Tab page content are with:
+* Some of the ways you can customize your New Tab page content are with:
 
-Different themes
+* Different themes
 Your cart
 The "Recipes" card
 
@@ -50,3 +52,5 @@ To open a new window, use a keyboard shortcut:
 Windows & Linux: Ctrl + n
 
 Mac: ⌘ + n
+
+######   Group your tabs
