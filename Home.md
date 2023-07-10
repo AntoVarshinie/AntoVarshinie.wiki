@@ -22,7 +22,7 @@ Under “Shortcuts,” select My shortcuts or Most visited sites.
 
 To hide shortcuts, turn off Show shortcuts
 
-### To remove or edit a site
+### To Remove or Edit a Site
 
 Point to its icon. 
 
