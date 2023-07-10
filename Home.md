@@ -54,3 +54,17 @@ Windows & Linux: Ctrl + n
 Mac: ⌘ + n
 
 ######   Group your tabs
+
+You can organize your tabs with groups.
+ 
+On your computer, open Chrome Chrome.
+
+Click New tab New tab.
+
+Right-click a tab and then select Add to new group.
+To edit your tab group: Right-click the colored circle or name to the left. You can:
+Name your group.
+Add more tabs to the group.
+Remove the group.
+To add a tab to an existing group: Drag the tab into the group.
+To remove a tab from a group: Right-click the tab, then select Remove from group.
