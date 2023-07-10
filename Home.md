@@ -70,4 +70,4 @@ To add a tab to an existing group: Drag the tab into the group.
 To remove a tab from a group: Right-click the tab, then select Remove from group.
 
 
-![alt text](logo.png "Title")
+![alt text](logo1.jfif "Title")
