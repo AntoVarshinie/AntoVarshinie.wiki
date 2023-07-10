@@ -1,4 +1,4 @@
-#Table of content
+# Table of content
 
 1.[What-Is-Google-Chrome](#What-Is-Google-Chrome)
 
@@ -29,3 +29,13 @@ Point to its icon.
 At the top right of the icon, click More More.
 
 Select either Edit shortcut or Remove.
+
+#### Use tabs in Chrome
+
+You can open as many tabs as you want in Chrome. You can also view all your tabs and switch between them. When you open a new tab, a personalized New Tab page based on your browsing history appears.
+
+Some of the ways you can customize your New Tab page content are with:
+
+Different themes
+Your cart
+The "Recipes" card
