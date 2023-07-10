@@ -2,13 +2,11 @@
 
 1.[What-Is-Google-Chrome](#What-Is-Google-Chrome)
 
-2.[How-to-Use-Google-Chrome](#How-to-Use-Google-Chrome)
+2.[Customize your New Tab page ](#Customize-your-New-Tab-page)
 
-3.[Customize your New Tab page ](#Customize-your-New-Tab-page)
+3.[To remove or edit a site](#To-Remove-Or-Edit-A-Site)
 
-4.[To remove or edit a site](#To-Remove-Or-Edit-A-Site)
-
-5. [Open a new tab or window](#Open-a-new-tab-or-window)
+6. [Open a new tab or window](#Open-a-new-tab-or-window)
 
 ##  What Is Google Chrome
    Google Chrome browser is a free web browser used for accessing the internet and running web-based applications. Google Chrome is available for Microsoft Windows, Apple macOS and Linux desktop operating systems (OSes), as well as the Android and iOS mobile operating systems. Google Chrome is the default browser for Google devices including Android phones and Chromebook laptops.
