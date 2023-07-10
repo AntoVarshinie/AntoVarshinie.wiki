@@ -43,7 +43,7 @@ Different themes
 Your cart
 The "Recipes" card
 
-######  Open a new tab or window
+###### ** Open a new tab or window**
 
 Click and drag the tab outside the Google Chrome window.
 
