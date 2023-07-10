@@ -6,7 +6,7 @@
 
 3.[To remove or edit a site](#To-Remove-Or-Edit-A-Site)
 
-6. [Open a new tab or window](#Open-a-new-tab-or-window)
+4.[Open a new tab or window](#Open-a-new-tab-or-window)
 
 ##  What Is Google Chrome
    Google Chrome browser is a free web browser used for accessing the internet and running web-based applications. Google Chrome is available for Microsoft Windows, Apple macOS and Linux desktop operating systems (OSes), as well as the Android and iOS mobile operating systems. Google Chrome is the default browser for Google devices including Android phones and Chromebook laptops.
