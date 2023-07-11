@@ -1,9 +1,11 @@
 ### Summary 
 
-      Complete Guidelines about Login Activities.
+      This document intend instruction about extract Login methods .
 
 
-### How to Register 
+### multifactor authentication:
+
+   In this document we have used multifactor authentication. Multi-factor Authentication is an authentication method that requires the user to provide two or more verification factors to gain access to a resource.  
  
 #### steps 
 
