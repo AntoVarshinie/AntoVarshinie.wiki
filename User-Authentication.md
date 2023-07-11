@@ -1,12 +1,15 @@
 ### Summary 
 
-      This document intend instruction about extract Login methods .
+      This article is intended as guidance for extracting login techniques.
 
 
 ### multifactor authentication:
 
-   In this document we have used multifactor authentication. Multi-factor Authentication is an authentication method that requires the user to provide two or more verification factors to gain access to a resource.  
+    We have used two-factor authentication in this document. It is utilized since it will increase the security of your firm by demanding your users to provide identification other than just a username and password.
  
+#### what is Multifactor authentication:
+
+       multifactor authentication is that 
 #### steps 
 
              1. Enter your name
