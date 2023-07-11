@@ -1,15 +1,15 @@
 ### Summary 
 
-      This article is intended as guidance for extracting login techniques.
+   This article is intended as guidance for extracting login techniques.
 
 
 ### multifactor authentication:
 
-    We have used two-factor authentication in this document. It is utilized since it will increase the security of your firm by demanding your users to provide identification other than just a username and password.
+  We have used two-factor authentication in this document. It is utilized since it will increase the security of your firm by demanding your users to provide identification other than just a username and password.
  
 #### what is Multifactor authentication:
 
-       multifactor authentication is that 
+  multifactor authentication is that 
 #### steps 
 
              1. Enter your name
