@@ -1,11 +1,11 @@
-# How to Register 
+### How to Register 
 
-## Login With Email and Password 
+### Login With Email and Password 
 
 ### Login With Email and OTP 
 
-#### Token 
+### Token 
 
-##### Forget Password Or Reset Password 
+### Forget Password Or Reset Password 
 
-##### Logout 
+### Logout 
