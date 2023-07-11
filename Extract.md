@@ -8,6 +8,8 @@
 
 1. [User Authentication](#User-Authentication) 
 
+### How to Register 
+
 2. [roles & Permission](#role-&-Permission)
 
 
