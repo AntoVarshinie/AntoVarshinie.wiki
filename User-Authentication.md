@@ -3,7 +3,7 @@
    This article is intended as guidance for extracting login techniques.
 
 
-### multifactor authentication:
+### Multifactor authentication:
 
   We have used two-factor authentication in this document. It is utilized since it will increase the security of your firm by demanding your users to provide identification other than just a username and password.
  
