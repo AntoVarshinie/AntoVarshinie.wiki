@@ -6,9 +6,7 @@
 
 ## Task 
 
-1. [User Authentication](#User-Authentication) 
-
-### How to Register 
+1. [User Authentication](#User-Authentication)  
 
 2. [roles & Permission](#role-&-Permission)
 
