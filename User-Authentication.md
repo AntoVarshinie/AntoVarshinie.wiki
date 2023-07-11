@@ -5,10 +5,10 @@
 
 ### Multifactor authentication:
 
-  We have used two-factor authentication in this document. It is utilized since it will increase the security of your firm by demanding your users to provide identification other than just a username and password.
+  We have used two-factor authentication in this document. It is utilized since it will increase the security of your firm by demanding your users to provide identification other than just a username and password. By requesting additional verification data, multifactor authentication works. One-time passwords (OTPs) are among the most frequently used forms of multifactor authentication that consumers come across. OTPs are the 4 to 8 digit codes that you frequently receive via email, SMS, or a mobile device.
  
 #### what is Multifactor authentication:
-
+ 
  
 
   multifactor authentication is that 
