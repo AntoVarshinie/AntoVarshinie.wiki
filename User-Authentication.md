@@ -1,5 +1,7 @@
 ### Summary 
 
+      Complete Guidelines about Login Activities 
+
 
 ### How to Register 
 
