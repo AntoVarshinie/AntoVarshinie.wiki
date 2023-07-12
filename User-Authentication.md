@@ -14,7 +14,6 @@
 #### Login Flow 
 
  This Login Flow chart will Clearly show how to signup and login to Extract. 
-
 #### Types Of Authentication is Used:
 
  Authentication is the process of verifying a user or device before allowing access to a system or resources. This ensure only those with authorized credentials gain access to secure systems. In this Extract login procedure, we employed two types of authentication. We made use of.
