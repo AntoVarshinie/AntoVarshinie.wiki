@@ -25,4 +25,7 @@
 
 #### Authentication Function 
 
-Authentication 
+##### Register 
+##### Login 
+##### Forget Password 
+##### Logout 
