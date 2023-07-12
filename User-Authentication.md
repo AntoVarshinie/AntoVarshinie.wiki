@@ -17,10 +17,14 @@
 
 #### Types Of Authentication is Used:
 
+In Extract login procedure, we employed two types of authentication. We made use of.
+
    1.  Login  
 
    2. Token 
 
+this extract login strategy makes use of two authentication elements.
+
 #### Authentication Function 
 
-   Authentication 
+Authentication 
