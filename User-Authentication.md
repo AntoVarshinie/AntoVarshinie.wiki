@@ -14,9 +14,9 @@
 ##### 
 ##### Types Of Authentication is Used:
 
-   Login With Email and Password or Email and OTP 
+   1.  Login  
 
-   Token 
+   2. Token 
 
 ##### Authentication Function 
 
