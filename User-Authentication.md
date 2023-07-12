@@ -13,6 +13,8 @@
   
 #### Login Flow 
 
+This Login Flow chart will Clearly show how to signup and login to Extract techniques.
+
 ![Login Flow](https://github.com/AntoVarshinie/AntoVarshinie/assets/138988177/47ca600c-294f-43f1-b03e-91cf865b77f6)
 
 #### Types Of Authentication is Used:
@@ -22,8 +24,6 @@ In Extract login procedure, we employed two types of authentication. We made use
    1.  Login  
 
    2. Token 
-
-this extract login strategy makes use of two authentication elements.
 
 #### Authentication Function 
 
