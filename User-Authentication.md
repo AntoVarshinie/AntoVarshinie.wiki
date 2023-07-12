@@ -26,9 +26,10 @@
 #### Authentication Function 
 
 ##### Register 
-         1.
-         2. 
-         3
+         1. Enter Your Name 
+         2. Enter Your Email Id 
+         3  Enter Your Password 
+         4. Conform Password  
 ##### Login 
 ##### Forget Password 
 ##### Logout 
