@@ -14,6 +14,9 @@
 #### Login Flow 
 
  This Login Flow chart will Clearly show how to signup and login to Extract. 
+
+![Login  FloW](https://github.com/AntoVarshinie/AntoVarshinie/assets/138988177/e4beb591-82ee-478c-ab0b-ea7edb45bd3d)
+
 #### Types Of Authentication is Used:
 
  Authentication is the process of verifying a user or device before allowing access to a system or resources. This ensure only those with authorized credentials gain access to secure systems. In this Extract login procedure, we employed two types of authentication. We made use of.
