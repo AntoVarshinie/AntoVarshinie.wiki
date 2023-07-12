@@ -13,7 +13,7 @@
   
 #### Login Flow 
 
-This Login Flow chart will Clearly show how to signup and login to Extract techniques.
+This Login Flow chart will Clearly show how to signup and login to Extract. 
 
 ![Login Flow](https://github.com/AntoVarshinie/AntoVarshinie/assets/138988177/47ca600c-294f-43f1-b03e-91cf865b77f6)
 
