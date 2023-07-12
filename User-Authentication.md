@@ -26,6 +26,9 @@
 #### Authentication Function 
 
 ##### Register 
+         1.
+         2. 
+         3
 ##### Login 
 ##### Forget Password 
 ##### Logout 
