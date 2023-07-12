@@ -15,7 +15,8 @@
 
  This Login Flow chart will Clearly show how to signup and login to Extract. 
 
-![Login  FloW](https://github.com/AntoVarshinie/AntoVarshinie/assets/138988177/e4beb591-82ee-478c-ab0b-ea7edb45bd3d)
+![Screenshot (5)](https://github.com/AntoVarshinie/AntoVarshinie/assets/138988177/5f9ec13e-2d9d-46b6-9ce5-1d6eb147482f)
+
 
 #### Types Of Authentication is Used:
 
