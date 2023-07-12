@@ -11,7 +11,10 @@
 
  MFA, or multi-factor authentication, secures your apps by using a second source of validation prior to providing users access. Personal gadgets, like a phone or token, as well as geographic or network locations are typical examples of multi-factor authentication. Before allowing individuals access to vital systems, companies can confirm their identities using MFA.
   
-##### 
+##### Login Flow 
+
+Login Flow.png
+
 ##### Types Of Authentication is Used:
 
    1.  Login  
