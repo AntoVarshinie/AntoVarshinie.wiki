@@ -1,3 +1,3 @@
 ### Summary
 
-In this document you can find the roles & permissions that is available in
+In this document you can find the roles & permissions 
