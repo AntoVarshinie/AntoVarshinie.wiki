@@ -43,12 +43,12 @@ If you are a new user, you must create an account in the extract. here are the p
 
 ##### Login Process
 
-We used two different types of login mechanisms. After registering, you must login to your account using one of the flowing methods. 
-  Login with Email and password:
-
-###### Steps 
-
+We used two different types of login mechanisms. After registering, you must login to your account using one of the flowing methods.
+ 
 Login with Email and password:
 
+###### Steps 
+Login with Email and OTP:
+###### Steps 
 ##### Forget Password Process
 ##### Logout Process
