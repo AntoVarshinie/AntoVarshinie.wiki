@@ -1,6 +1,6 @@
 ### Summary 
 
-   This article is intended as guidance for extracting login techniques.
+   This document is intended as guidance for extracting login techniques.
 
 
 ### Multifactor authentication:
