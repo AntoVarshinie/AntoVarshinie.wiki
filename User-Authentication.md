@@ -31,7 +31,8 @@ It is the process of recognizing a user's identity.
 
 ##### Register 
 If you are a new user, you must create an account in the extract. here are the procedures to registering or signing up for an account.  
-**** Steps 
+###### Steps 
+
          1. Enter Your Name 
          2. Enter Your Email Id 
          3  Enter Your Password 
