@@ -26,20 +26,29 @@
 
    2. Token 
 
-#### Authentication Function                          
+#### Authentication Function
+                          
 It is the process of recognizing a user's identity. 
 
-##### Register 
-If you are a new user, you must create an account in the extract. here are the procedures to registering or signing up for an account.  
+##### Register  
+
+If you are a new user, you must create an account in the extract. here are the procedures to registering or signing up for an account. 
+ 
 ###### Steps 
 
          1. Enter Your Name 
          2. Enter Your Email Id 
          3  Enter Your Password 
          4. Conform Password  signup 
+
 ##### Login 
-we have included two types of login method  
+
+We used two different types of login mechanisms. After registering, you must login to your account using one of the flowing methods. 
+  Login with Email and password:
+
+###### Steps 
+
 Login with Email and password:
- After registration you have to login into your account.
+
 ##### Forget Password 
 ##### Logout 
