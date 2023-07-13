@@ -15,7 +15,7 @@ Multifactor Authentication, or multi-factor authentication, secures your apps by
 
  This Login Flow chart will Clearly show how to signup and login to Extract. 
 
-![Screenshot (5)](https://github.com/AntoVarshinie/AntoVarshinie/assets/138988177/5f9ec13e-2d9d-46b6-9ce5-1d6eb147482f)
+
 
 
 **Types Of Authentication Used**
