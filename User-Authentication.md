@@ -67,6 +67,8 @@ Token will be produced after you log in to your extract account. You must mark d
   
 ##### Forget Password : 
 
+In this Process you have forget your password you can change your password by clicking forget password Option.
+  
 ###### Steps 
         1. Enter your Email Id 
         2. Reset your new password 
