@@ -39,7 +39,7 @@ If you are a new user, you must create an account in the extract. here are the p
          1. Enter Your Name 
          2. Enter Your Email Id 
          3  Enter Your Password 
-         4. Conform Password  signup 
+         4. Conform your Password and signup 
 
 ##### Login Process
 
