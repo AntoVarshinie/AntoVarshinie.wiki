@@ -28,7 +28,7 @@ Multifactor Authentication, or multi-factor authentication, secures your apps by
 
 #### Authentication Function 
                           
-It is the process of recognizing a user's identity. 
+ Authentication is the process of verifying a user or device before allowing access to a resources.
 
 **Register Process** 
 
@@ -71,13 +71,13 @@ We used two different types of login mechanisms. After registering, you must log
 Token will be produced after you log in to your extract account. You must mark down the token. Only by using the token will you be able to access your account. While logging out, you must use the token. 
 
   
-**Forget Password** 
-
-In this Process you can change your password by clicking forget password Option.
+**Forget Password**
+ 
+You can change your password for security reasons or reset it if you forget it. 
   
 **Steps** 
 
-        1. Enter your Email Id 
+        1. Enter your Email Id to reset your password
 
         2. Reset your new password
  
