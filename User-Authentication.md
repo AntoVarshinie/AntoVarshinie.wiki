@@ -1,15 +1,15 @@
 ### Summary 
 
-   This document is intended as guidance for extracting login techniques.
+This document is intended as guidance for extracting login techniques.
 
 
 ### Multifactor authentication:
 
-  We have used two-factor authentication in this document. It is utilized since it will increase the security of your firm by demanding your users to provide identification other than just a username and password. By requesting additional verification data, multifactor authentication works. One-time passwords (OTPs) are among the most frequently used forms of multifactor authentication that consumers come across. OTPs are the 4 to 8 digit codes that you frequently receive via email, SMS, or a mobile device.
+We have used two-factor authentication in this document. It is utilized since it will increase the security of your firm by demanding your users to provide identification other than just a username and password. By requesting additional verification data, multifactor authentication works. One-time passwords (OTPs) are among the most frequently used forms of multifactor authentication that consumers come across. OTPs are the 4 to 8 digit codes that you frequently receive via email, SMS, or a mobile device.
  
 #### what is Multifactor authentication:
 
- MFA, or multi-factor authentication, secures your apps by using a second source of validation prior to providing users access. Personal gadgets, like a phone or token, as well as geographic or network locations are typical examples of multi-factor authentication. Before allowing individuals access to vital systems, companies can confirm their identities using MFA.
+Multifactor Authentication, or multi-factor authentication, secures your apps by using a second source of validation prior to providing users access. Personal gadgets, like a phone or token, as well as geographic or network locations are typical examples of multi-factor authentication. Before allowing individuals access to vital systems, companies can confirm their identities using Multifactor Authentication.
   
 #### Login Flow : 
 
