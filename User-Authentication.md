@@ -45,14 +45,14 @@ If you are a new user, you must create an account in the extract. here are the p
 
 We used two different types of login mechanisms. After registering, you must login to your account using one of the flowing methods.
  
-Login with Email and password:
+##### Login with Email and password:
 
 ###### Steps 
 
          1. Enter your Email Id in Login page 
          2.Login your account using your password
 
-Login with Email and OTP:
+##### Login with Email and OTP:
 
 ###### Steps 
 
@@ -60,7 +60,7 @@ Login with Email and OTP:
          2. OTP will be generated in your Email 
          3. Login your account using the OTP.
 
-###### TOKEN 
+**TOKEN **
 
 Token will be produced after you log in to your extract account. You must mark down the token. Only by using the token will you be able to access your account. While logging out, you must use the token. 
 
