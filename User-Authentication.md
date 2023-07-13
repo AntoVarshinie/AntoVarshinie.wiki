@@ -32,7 +32,7 @@ Multifactor Authentication, or multi-factor authentication, secures your apps by
 
 **Register Process** 
 
-If you are a new user, you must create an account in the extract. here are the procedures to registering or signing up for an account. 
+If you are a new user, you must create an account in the extract. here are the procedures to  signing up for an account. 
  
 **Steps**  
 
