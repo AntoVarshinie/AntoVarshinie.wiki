@@ -4,6 +4,6 @@ Optical Character Recognition[OCR] technology is an efficient business process t
 
 ## Table of Contents
 
-1. [User Authentication](#User-Authentication) https://github.com/AntoVarshinie/AntoVarshinie/wiki/Extract#:~:text=Roles%20%26%20Permission-,User%20Authentication,-Add%20a%20custom 
+1. [User Authentication](#User-Authentication) 
 
 2. [roles & Permission](#role-&-Permission)
