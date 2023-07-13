@@ -86,9 +86,6 @@ You can change your password for security reasons or reset it if you forget it.
         4. Token will be generated 
 
 **Logout Process**
+
+Logout your account by using your token. 
  
-**Steps** 
-
-        1. Enter your token Id for logout  
-
-        2. Logout your account 
