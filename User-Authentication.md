@@ -11,7 +11,7 @@
 
  MFA, or multi-factor authentication, secures your apps by using a second source of validation prior to providing users access. Personal gadgets, like a phone or token, as well as geographic or network locations are typical examples of multi-factor authentication. Before allowing individuals access to vital systems, companies can confirm their identities using MFA.
   
-#### Login Flow 
+#### Login Flow : 
 
  This Login Flow chart will Clearly show how to signup and login to Extract. 
 
@@ -26,11 +26,11 @@
 
    2. Token 
 
-#### Authentication Function
+#### Authentication Function : 
                           
 It is the process of recognizing a user's identity. 
 
-##### Register Process 
+##### Register Process :  
 
 If you are a new user, you must create an account in the extract. here are the procedures to registering or signing up for an account. 
  
@@ -41,7 +41,7 @@ If you are a new user, you must create an account in the extract. here are the p
          3  Enter Your Password 
          4. Conform your Password and signup 
 
-##### Login Process
+##### Login Process :
 
 We used two different types of login mechanisms. After registering, you must login to your account using one of the flowing methods.
  
@@ -65,5 +65,8 @@ Login with Email and OTP:
 Token will be produced after you log in to your extract account. You must mark down the token. Only by using the token will you be able to access your account. While logging out, you must use the token. 
 
   
-##### Forget Password Process
-##### Logout Process
+##### Forget Password Process : 
+
+###### Steps 
+
+##### Logout Process : 
