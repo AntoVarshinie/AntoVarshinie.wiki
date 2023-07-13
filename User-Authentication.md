@@ -48,7 +48,21 @@ We used two different types of login mechanisms. After registering, you must log
 Login with Email and password:
 
 ###### Steps 
+
+         1. Enter your Email Id in Login page 
+         2.Login your account using your password
+
 Login with Email and OTP:
+
 ###### Steps 
+
+         1. Enter your Email Id 
+         2. OTP will be generated in your Email 
+         3. Login your account using the OTP.
+
+###### TOKEN 
+
+
+  
 ##### Forget Password Process
 ##### Logout Process
