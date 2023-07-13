@@ -30,7 +30,7 @@
                           
 It is the process of recognizing a user's identity. 
 
-##### Register  
+##### Register Process 
 
 If you are a new user, you must create an account in the extract. here are the procedures to registering or signing up for an account. 
  
@@ -41,7 +41,7 @@ If you are a new user, you must create an account in the extract. here are the p
          3  Enter Your Password 
          4. Conform Password  signup 
 
-##### Login 
+##### Login Process
 
 We used two different types of login mechanisms. After registering, you must login to your account using one of the flowing methods. 
   Login with Email and password:
@@ -50,5 +50,5 @@ We used two different types of login mechanisms. After registering, you must log
 
 Login with Email and password:
 
-##### Forget Password 
-##### Logout 
+##### Forget Password Process
+##### Logout Process
