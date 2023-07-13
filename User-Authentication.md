@@ -22,7 +22,7 @@ Multifactor Authentication, or multi-factor authentication, secures your apps by
 
  Authentication is the process of verifying a user or device before allowing access to a system or resources. This ensure only those with authorized credentials gain access to secure systems. In this Extract login procedure, we employed two types of authentication. We made use of.
 
-   1.  Login & 
+   1. Login & 
 
    2. Token 
 
@@ -37,8 +37,11 @@ If you are a new user, you must create an account in the extract. here are the p
 **Steps**  
 
          1. Enter Your Name 
+
          2. Enter Your Email Id 
+
          3  Enter Your Password 
+
          4. Conform your Password and signup 
 
 **Login Process**
@@ -49,7 +52,8 @@ We used two different types of login mechanisms. After registering, you must log
 
 **Steps**
 
-         1. Enter your Email Id in Login page 
+         1. Enter your Email Id in Login page
+ 
          2.Login your account using your password
 
 **Login with Email and OTP**
@@ -57,7 +61,9 @@ We used two different types of login mechanisms. After registering, you must log
 **Steps**
 
          1. Enter your Email Id 
+
          2. OTP will be generated in your Email 
+
          3. Login your account using the OTP.
 
 **TOKEN**
@@ -70,9 +76,13 @@ Token will be produced after you log in to your extract account. You must mark d
 In this Process you can change your password by clicking forget password Option.
   
 **Steps** 
+
         1. Enter your Email Id 
-        2. Reset your new password 
+
+        2. Reset your new password
+ 
         3. Conform your password 
+
         4. Token will be generated 
 
 **Logout Process**
@@ -80,4 +90,5 @@ In this Process you can change your password by clicking forget password Option.
 **Steps** 
 
         1. Enter your token Id for logout  
+
         2. Logout your account 
