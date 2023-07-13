@@ -18,13 +18,14 @@ Multifactor Authentication, or multi-factor authentication, secures your apps by
 ![Screenshot (5)](https://github.com/AntoVarshinie/AntoVarshinie/assets/138988177/5f9ec13e-2d9d-46b6-9ce5-1d6eb147482f)
 
 
-**Types Of Authentication is Used**
+**Types Of Authentication Used**
 
  Authentication is the process of verifying a user or device before allowing access to a system or resources. This ensure only those with authorized credentials gain access to secure systems. In this Extract login procedure, we employed two types of authentication. We made use of.
 
-   1. Login & 
-
-   2. Token 
+     1. Login  
+     1.1. Login with Email & Password 
+     1.2.Login with Email & OTP
+     2. Token 
 
 ### Authentication Function 
                           
