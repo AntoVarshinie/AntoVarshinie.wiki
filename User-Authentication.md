@@ -62,6 +62,7 @@ Login with Email and OTP:
 
 ###### TOKEN 
 
+Token will be produced after you log in to your extract account. You must mark down the token. Only by using the token will you be able to access your account. While logging out, you must use the token. 
 
   
 ##### Forget Password Process
