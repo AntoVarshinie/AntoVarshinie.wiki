@@ -11,7 +11,7 @@ We have used two-factor authentication in this document. It is utilized since it
 
 Multifactor Authentication, or multi-factor authentication, secures your apps by using a second source of validation prior to providing users access. Personal gadgets, like a phone or token, as well as geographic or network locations are typical examples of multi-factor authentication. Before allowing individuals access to vital systems, companies can confirm their identities using Multifactor Authentication.
   
-#### Login Flow
+### Login Flow
 
  This Login Flow chart will Clearly show how to signup and login to Extract. 
 
@@ -26,7 +26,7 @@ Multifactor Authentication, or multi-factor authentication, secures your apps by
 
    2. Token 
 
-#### Authentication Function 
+### Authentication Function 
                           
  Authentication is the process of verifying a user or device before allowing access to a resources.
 
