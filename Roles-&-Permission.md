@@ -1,10 +1,11 @@
 ### Summary
 
-In this document you can find the roles & permissions.
+In this document you can find the roles & permissions in Extract.
 
-### Create Roles
+### Roles 
 
+**Create Roles**
 
+**Get Roles**
 
-### Get Roles
-### Update Roles 
+**Update Roles**
