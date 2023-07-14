@@ -17,6 +17,8 @@ Multifactor Authentication, or multi-factor authentication, secures your apps by
 
 
 
+![Login Flow](https://github.com/AntoVarshinie/AntoVarshinie/assets/138988177/95c428e3-d443-4214-9900-e345ebce4a14)
+
 
 **Types Of Authentication Used**
 
