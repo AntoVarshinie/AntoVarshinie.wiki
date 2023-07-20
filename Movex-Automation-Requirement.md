@@ -37,9 +37,6 @@ Tools and applications used.
 
 Process Flow
 
-As – Is
-
-To – Be
 
 Assumption dependencies 
 
