@@ -10,12 +10,9 @@ Project Manager / Dept :
 
 Project Scope: 
 
-The invoice data should be converted into CVS file.
+ Convert the invoice data into CSV file 
 
 Scope:
-
-1.Activities in scope:-
-
 
 1.Activities in scope:-
 * Invoice data needs to be converted into CSV file for closed status in AMX data base on daily basis.
