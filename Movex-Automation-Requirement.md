@@ -10,7 +10,9 @@ Project Manager / Dept :
 
 Project Scope: 
 
- Convert the invoice data into CSV file 
+Value in invoice has to extracted, extracted value has to be converted in Comma Separated Value[CSV].
+
+CSV has to be kept in closed status in AMX data base on daily basis  
 
 Scope:
 
