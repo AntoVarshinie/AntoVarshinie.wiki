@@ -10,9 +10,11 @@ Project Manager / Dept :
 
 Project Scope: 
 
-Value in invoice has to extracted, extracted value has to be converted in Comma Separated Value[CSV].
+* The initial task involves extracting relevant information from invoices, identifying specific values and data's.
 
-CSV has to be kept in closed status in AMX data base on daily basis  
+* Once extracted, the values are converted into Comma Separated Value[CSV] format for easy processing and storage.
+
+* The CSV files are then kept in a closed status in the AMX database in a daily basis. 
 
 Scope:
 
