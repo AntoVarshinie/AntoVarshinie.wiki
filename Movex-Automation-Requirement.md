@@ -16,6 +16,9 @@ Project Scope:
 
 * The CSV files are then kept in a closed status in the AMX database in a daily basis. 
 
+
+The process involves extracting values from invoices, converting them into comma-separated values(CSV), and then storing the CSV file in a closed status in the AMX database on a daily base
+
 Scope:
 
 1.Activities in scope:-
