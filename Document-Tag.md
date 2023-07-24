@@ -4,7 +4,7 @@ Document Tag is the tag used to
 
 Update
 
-One has the flexibility to modify both the name and ID associated with the folder. The name must consist of a minimum of 32 characters.
+One has the flexibility to modify both the name and ID associated with the folder. The name must consist of a minimum of 32 characters alphabet.
 
 View
 
