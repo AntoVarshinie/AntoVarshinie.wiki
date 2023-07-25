@@ -1,14 +1,14 @@
-Project Name : Movex Automation Requirement
+**Project Name :** Movex Automation Requirement
 
-Project Title : New initiative 
+**Project Title :** New initiative 
 
-Project Start Date : 
+**Project Start Date :** 
 
-Project End Date :
+**Project End Date :**
 
-Project Manager / Dept : 
+**Project Manager / Dept :** 
 
-Project Scope: 
+**Project Scope:** 
 
 * The initial task involves extracting relevant information from invoices, identifying specific values and data's.
 
@@ -19,9 +19,9 @@ Project Scope:
 
 The process involves extracting values from invoices, converting them into comma-separated values(CSV), and then storing the CSV file in a closed status in the AMX database on a daily base
 
-Scope:
+**Scope:**
 
-1.Activities in scope:-
+**1.Activities in scope:-**
 * Invoice data needs to be converted into CSV file for closed status in AMX data base on daily basis.
 * Create output CSV for each invoices.
 * Output CSV should have both header and line item data of an invoice.
@@ -38,16 +38,14 @@ Scope:
 * Converted output CSVs should be placed in common share path
 
 
-2.Activties out scope
+**2.Activties out scope :-**
 
-Tools and applications used.
-
-Process Flow
+**Process Flow :-**
 
 ![Movex Flow Chart](https://github.com/AntoVarshinie/AntoVarshinie/assets/138988177/402b6d34-ef69-4087-8db5-c2eb7aa665ad)
 
 
-Assumption dependencies 
+**Assumption dependencies :-** 
 
-Project Plan
+**Project Plan :-**
      
