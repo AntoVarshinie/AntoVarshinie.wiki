@@ -1,6 +1,8 @@
 **Document Tag**
 
-Document Tag is the tag used to 
+document tags are integrated into text document and they are actually a set of directions which directs a browser what to do and what props to use.
+
+The document tag should have a unique name comprising only alphabetic characters and containing a minimum of 32 characters. 
 
 Update
 
