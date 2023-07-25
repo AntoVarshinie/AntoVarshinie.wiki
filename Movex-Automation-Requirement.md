@@ -40,6 +40,8 @@ The process involves extracting values from invoices, converting them into comma
 
 **2.Activties out scope :-**
 
+Unit vendors need to handle manually by client 
+
 **Process Flow :-**
 
 ![Movex Flow Chart](https://github.com/AntoVarshinie/AntoVarshinie/assets/138988177/402b6d34-ef69-4087-8db5-c2eb7aa665ad)
