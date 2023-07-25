@@ -2,11 +2,11 @@
 
 Document Tag is used to label file names.
 
-The document tag should have a unique name comprising only alphabetic characters and containing a minimum of 32 characters. 
+The document tag should have a unique name comprising only alphabetic characters and containing a maximum of 32 characters. 
 
 **Update**
 
-One has the flexibility to modify both the name and ID associated with the folder. The name must consist of a minimum of 32 characters alphabet.
+One has the flexibility to modify the name and ID associated with the folder. The name must consist of a maximum of 32 characters alphabet.
 
 **View**
 
