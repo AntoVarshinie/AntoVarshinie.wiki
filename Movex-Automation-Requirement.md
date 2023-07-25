@@ -35,7 +35,7 @@ Scope:
 * GST from header field needs to be captured in the last row of the line items after Freight.
 * If we have GST in line item, then the Net line total should be excluded by GST. 
 * Divide the Net line total by 1.1 for the vendors highlighted in the Vendor Details sheet.
-* Converted output CSVs should be placed in common sharepath
+* Converted output CSVs should be placed in common share path
 
 
 2.Activties out scope
@@ -43,6 +43,8 @@ Scope:
 Tools and applications used.
 
 Process Flow
+
+![Movex Flow Chart](https://github.com/AntoVarshinie/AntoVarshinie/assets/138988177/402b6d34-ef69-4087-8db5-c2eb7aa665ad)
 
 
 Assumption dependencies 
