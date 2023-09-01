@@ -1,0 +1,1 @@
+file:///C:/Users/eantov/Documents/[2020-Scrum-Guide-US.pdf](file:///C:/Users/eantov/Documents/2020-Scrum-Guide-US.pdf)
